@@ -1,0 +1,13 @@
+
+# Robots.txt - Haddad Riyadh & Al Kharj
+
+User-agent: *
+Allow: /
+
+# Prevent crawling private or development paths
+Disallow: /admin/
+Disallow: /api/
+Disallow: /node_modules/
+
+# Sitemap
+# Add the full sitemap URL after connecting the domain
