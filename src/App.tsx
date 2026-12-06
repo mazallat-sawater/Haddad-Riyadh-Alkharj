@@ -1,4 +1,3 @@
-
 import { lazy, Suspense } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import FloatingButtons from "./components/FloatingButtons";
@@ -46,7 +45,7 @@ const LoadingFallback = () => (
 );
 
 const App = () => (
-  <BrowserRouter>
+  <BrowserRouter basename="/Haddad-Riyadh-Alkharj">
     <Suspense fallback={<LoadingFallback />}>
       <Routes>
         <Route path="/" element={<Index />} />
