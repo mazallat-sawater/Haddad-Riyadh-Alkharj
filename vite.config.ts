@@ -22,17 +22,35 @@ export default defineConfig(({ mode }) => ({
   plugins: [
     react(),
     {
-      name: "copy-htaccess",
+      name: "github-pages-spa-fallback",
+
       closeBundle() {
         if (mode === "production") {
+          // Copy hosting configuration files
           try {
             copyFileSync("public/.htaccess", "dist/.htaccess");
             copyFileSync("public/web.config", "dist/web.config");
           } catch (err) {
             console.warn(
-              "Could not copy .htaccess or web.config:",
+              "Could not copy hosting configuration files:",
               err
             );
+          }
+
+          // Create GitHub Pages fallback for React Router
+          try {
+            copyFileSync("dist/index.html", "dist/404.html");
+
+            console.log(
+              "GitHub Pages SPA fallback created successfully."
+            );
+          } catch (err) {
+            console.error(
+              "Could not create GitHub Pages 404.html:",
+              err
+            );
+
+            throw err;
           }
         }
       },
@@ -47,7 +65,9 @@ export default defineConfig(({ mode }) => ({
 
   build: {
     cssCodeSplit: true,
+
     minify: mode === "production" ? "esbuild" : false,
+
     rollupOptions: {
       output: {
         manualChunks: {
@@ -59,6 +79,7 @@ export default defineConfig(({ mode }) => ({
         },
       },
     },
+
     chunkSizeWarningLimit: 1000,
   },
 }));
