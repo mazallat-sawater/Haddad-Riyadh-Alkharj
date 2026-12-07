@@ -1,41 +1,11 @@
-
-<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://mazallat-sawater.github.io/Haddad-Riyadh-Alkharj/</loc>
-  </url>
-
-  <url>
-    <loc>https://mazallat-sawater.github.io/Haddad-Riyadh-Alkharj/canopies-detail/</loc>
-  </url>
-
-  <url>
-    <loc>https://mazallat-sawater.github.io/Haddad-Riyadh-Alkharj/sawnter-detail/</loc>
-  </url>
-
-  <url>
-    <loc>https://mazallat-sawater.github.io/Haddad-Riyadh-Alkharj/woodcladding-detail/</loc>
-  </url>
-
-  <url>
-    <loc>https://mazallat-sawater.github.io/Haddad-Riyadh-Alkharj/warehouses-detail/</loc>
-  </url>
-
-  <url>
-    <loc>https://mazallat-sawater.github.io/Haddad-Riyadh-Alkharj/sandwich-panel-detail/</loc>
-  </url>
-
-  <url>
-    <loc>https://mazallat-sawater.github.io/Haddad-Riyadh-Alkharj/cladding-detail/</loc>
-  </url>
-
-  <url>
-    <loc>https://mazallat-sawater.github.io/Haddad-Riyadh-Alkharj/fencing-detail/</loc>
-  </url>
-
-  <url>
-    <loc>https://mazallat-sawater.github.io/Haddad-Riyadh-Alkharj/doors-detail/</loc>
-  </url>
-
+  <url><loc>https://mazallat-sawater.github.io/Haddad-Riyadh-Alkharj/</loc></url>
+  <url><loc>https://mazallat-sawater.github.io/Haddad-Riyadh-Alkharj/canopies-detail/</loc></url>
+  <url><loc>https://mazallat-sawater.github.io/Haddad-Riyadh-Alkharj/sawnter-detail/</loc></url>
+  <url><loc>https://mazallat-sawater.github.io/Haddad-Riyadh-Alkharj/woodcladding-detail/</loc></url>
+  <url><loc>https://mazallat-sawater.github.io/Haddad-Riyadh-Alkharj/warehouses-detail/</loc></url>
+  <url><loc>https://mazallat-sawater.github.io/Haddad-Riyadh-Alkharj/sandwich-panel-detail/</loc></url>
+  <url><loc>https://mazallat-sawater.github.io/Haddad-Riyadh-Alkharj/cladding-detail/</loc></url>
+  <url><loc>https://mazallat-sawater.github.io/Haddad-Riyadh-Alkharj/fencing-detail/</loc></url>
+  <url><loc>https://mazallat-sawater.github.io/Haddad-Riyadh-Alkharj/doors-detail/</loc></url>
 </urlset>
